@@ -459,30 +459,32 @@ display: flex;
 align-items: center;
 justify-content: center;
 border-radius: 999px;
-background: rgba(255, 253, 249, 0.94);
+background: yellow !important;
 border: 1px solid var(--line);
 color: var(--gold);
 box-shadow: var(--soft-shadow);
 z-index: 4;
 }
+
 .floating-monogram span {
   display: flex;
   align-items: center;
   justify-content: center;
+
   width: 100%;
   height: 100%;
 
   font-family: 'Brittany Signature', 'Brittany', 'Allura', cursive;
   font-size: 60px;
   font-weight: 400;
-
   line-height: 1;
-  letter-spacing: -0.12em;
+
+  letter-spacing: 0;
 
   margin: 0;
   padding: 0;
 
-  transform: translate(-4px, 5px);
+  transform: none;
 }
 
 .snapshot-card {

@@ -459,7 +459,7 @@ display: flex;
 align-items: center;
 justify-content: center;
 border-radius: 999px;
-background: yellow !important;
+background: rgba(255, 253, 249, 0.94);
 border: 1px solid var(--line);
 color: var(--gold);
 box-shadow: var(--soft-shadow);
